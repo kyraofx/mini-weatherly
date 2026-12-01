@@ -2,7 +2,7 @@
 
 A responsive weather application that retrieves and displays current weather conditions for cities around the world using the Open-Meteo API.
 
-*Part of [MiniLab](https://github.com/kyraofx/mini-lab) — a collection of hands-on technical learning projects.*
+*Part of [Workshop](https://github.com/kyraofx/workshop) — a collection of hands-on technical learning projects.*
 
 **Category:** APIs & Integrations  
 **Learning Focus:** External API Integration  
@@ -74,8 +74,8 @@ No API key, backend, package installation, or build step is required. An interne
 
 ---
 
-### About MiniLab
+### About Workshop
 
-MiniLab is my personal collection of small technical projects created to explore technologies through hands-on learning and experimentation.
+Workshop is my personal collection of small technical projects created to explore technologies through hands-on learning and experimentation.
 
 Projects are intentionally limited in scope. They may be deployed, run locally, remain experimental, or be unfinished. They are not intended for production use or active maintenance.
