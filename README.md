@@ -72,13 +72,6 @@ Open `index.html` in a browser.
 
 No API key, backend, package installation, or build step is required. An internet connection is required to retrieve weather data.
 
-## Limitations
-
-- Displays current weather conditions only.
-- Uses the first matching location returned by the geocoding API.
-- Depends on external API availability.
-- No automated test suite is included.
-
 ---
 
 ### About MiniLab
