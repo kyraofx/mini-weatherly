@@ -57,7 +57,7 @@ Users can search for a city and view its current weather conditions through a re
 
 ### Live Demo
 
-[Try Weatherly](https://kyraofx.github.io/mini-weather-app/)
+[Try Weatherly](https://kyraofx.github.io/mini-weatherly/)
 
 ### Run Locally
 
