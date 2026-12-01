@@ -57,15 +57,15 @@ Users can search for a city and view its current weather conditions through a re
 
 ### Live Demo
 
-[Try Weatherly](https://kyraofx.github.io/weather-app/)
+[Try Weatherly]([https://kyraofx.github.io/mini-weather-app/])
 
 ### Run Locally
 
 Clone the repository:
 
 ```bash
-git clone https://github.com/kyraofx/weather-app.git
-cd weather-app
+git clone https://github.com/kyraofx/mini-weatherly.git
+cd mini-weatherly
 ```
 
 Open `index.html` in a browser.
